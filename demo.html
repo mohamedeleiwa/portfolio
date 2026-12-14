@@ -1,3 +1,1 @@
-<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interaktive Projekte | Mohamed Eleiwa</title><link rel="stylesheet" href="demo.css"></head>
-<body><header><a href="index.html#projekte">Zum Portfolio</a><nav aria-label="Demos"><a href="?project=raum">Raumplan</a><a href="?project=puls">Puls</a><a href="?project=termin">Terminfenster</a></nav></header><main id="app"></main><footer>Mohamed Eleiwa · Frontend-Studien mit Beispieldaten</footer><script src="demo.js" defer></script></body></html>
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Projekte – Mohamed Eleiwa</title><script>location.replace(({puls:'volt.html',raum:'riva.html',termin:'sora.html'})[new URLSearchParams(location.search).get('project')] || 'index.html#projekte')</script><a href="index.html#projekte">Projekte ansehen</a></html>

@@ -1,0 +1,18 @@
+@font-face{font-family:DM;src:url(regular.woff);font-display:swap}
+@font-face{font-family:DM;src:url(bold.woff);font-weight:bold;font-display:swap}
+@font-face{font-family:Corm;src:url(serif.woff);font-display:swap}
+@font-face{font-family:Corm;src:url(italic.woff);font-style:italic;font-display:swap}
+@font-face{font-family:Race;src:url(race.woff);font-display:swap}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,dl,dd{margin:0}
+body{font:1rem/1.55 DM,Arial,sans-serif}
+button,a,input,select{font:inherit;color:inherit}
+button,a{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:none;background:none;padding:0}
+a{text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+svg{display:block;flex-shrink:0}
+:focus-visible{outline:3px solid #45a0ff;outline-offset:3px}
+::selection{background:#ff572c;color:#121212}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

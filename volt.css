@@ -1,0 +1,35 @@
+:root{--x:5vw;--paper:#fff;--lime:#dfff37}
+.logo,h1,h2,h3,.ticker{font-family:Race,Impact,sans-serif}
+.logo{font-size:2.6rem;transform:skew(-12deg);letter-spacing:-.03em}.logo i{width:30px;height:29px;transform:skew(-18deg);background:repeating-linear-gradient(90deg,currentColor 0 7px,transparent 7px 10px)}
+nav,.bag{font-weight:bold}.bag{display:flex;align-items:center}.bag svg{margin-right:9px}.bag span{margin-right:6px}
+.hero{background:#db2803;min-height:clamp(580px,calc(100svh - 135px),56vw);display:grid;align-content:center;padding:56px var(--x)}
+.hero img{object-fit:fill}
+.hero h1{font-size:min(14.5vw,25vh);line-height:.83;transform:skew(-9deg);margin:.23em 0 .22em;letter-spacing:-.025em;width:min-content}
+.hero em{color:var(--lime);font-style:normal}.hero .eyebrow{letter-spacing:.13em}
+.hero .btn,.finder .btn{border-radius:50px}.hero .btn:hover{background:var(--lime);color:#111}
+.caption{position:absolute;bottom:30px;right:var(--x);font-size:.94rem;text-align:right;text-shadow:0 1px 5px #4005}.caption b{display:block;font-size:1.2rem}
+.ticker{display:flex;white-space:nowrap;overflow:hidden;background:var(--lime);color:#111;font-size:1.5rem;line-height:2;letter-spacing:.04em}
+.ticker span{animation:move 18s linear infinite}
+@keyframes move{to{transform:translateX(-100%)}}
+.cards{gap:36px 18px}.cards .row{margin-top:16px;gap:6px}.cards p{margin:2px 0;color:#565656}
+.frame{background:#eee}.frame img{aspect-ratio:1.25;object-fit:contain;mix-blend-mode:multiply;filter:brightness(1.23)}
+.finder{background:#111;color:white}.finder .btn{background:var(--lime);color:#111}
+.filters{margin:26px 0;gap:12px}.filters select{max-width:205px;margin:0}.tabs{margin:0}.tabs button{border-radius:60px}
+.focus{margin-top:30px}.product h1{margin:.14em 0;font-size:clamp(3.2rem,6.6vw,8rem)}.product p{margin-top:18px}
+fieldset{padding:0;border:none;margin:28px 0 20px}legend{padding:0;font-weight:bold}
+.sizes{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:12px}
+.sizes label{position:relative;cursor:pointer}.sizes input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;height:100%;min-height:0}.sizes span{display:block;padding:10px 0;text-align:center;border:1px solid #ccc}
+.sizes input:focus-visible+span{outline:2px solid blue}.sizes input:checked+span{background:#111;color:white}.sizes label:hover span{border-color:black}
+.product .btn,aside .btn{width:100%}.light,aside{background:#f4f4f2}
+.cart{display:grid;grid-template-columns:1.5fr 1fr;gap:5vw;margin-top:38px;align-items:start}
+.line{display:grid;grid-template-columns:32% auto max-content;gap:20px;padding:20px 0;border-top:1px solid #ddd}
+.step{display:flex;gap:12px;align-items:center;margin-top:12px}.step button{border:1px solid #ccc;width:36px;height:36px}.step button:disabled{opacity:.35}.del{text-decoration:underline;margin-top:10px;font-size:.9rem}
+aside{padding:clamp(22px,3vw,50px)}aside .btn,aside label{margin-top:24px}
+@media(max-width:940px){.hero{min-height:54vw}.caption{bottom:14px}.cart{grid-template-columns:1fr}.logo{font-size:2.1rem}.logo i{height:24px}.product .split{grid-template-columns:1fr}.product .focus{max-height:450px;object-fit:contain}.hero h1{font-size:16vw}}
+@media(max-width:700px){.bag span,.caption{display:none}.hero{min-height:calc(100svh - 120px);align-content:end;padding:54vw var(--x) 34px;background:linear-gradient(#d72b00,#f0370a)}.hero img{height:56%;object-fit:cover;object-position:90% center;mask-image:linear-gradient(black 86%,transparent)}.hero h1{font-size:23vw;margin:.21em 0}.hero .eyebrow{font-size:.75rem}.line{gap:12px}.cards .frame img{aspect-ratio:1.5}.tabs{gap:6px}.tabs button{font-size:.9rem;padding:10px}.filters select{font-size:.93rem}.cart h3{line-height:1.2}}
+.frame img{aspect-ratio:621/412;object-fit:cover}
+@media(max-width:700px){
+ .hero{background:linear-gradient(180deg,#dc2a05,#df2601 52%,#ef3707);padding-top:79vw}
+ .hero img{height:78vw;object-position:90% center;mask-image:linear-gradient(black 80%,transparent)}
+ .hero .copy{margin-left:2vw}.hero h1{font-size:clamp(5.5rem,24vw,10rem)}
+}
