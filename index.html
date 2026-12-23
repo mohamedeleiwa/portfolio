@@ -1,40 +1,138 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Eleiwa — Frontend-Entwicklung & Webdesign</title>
-<meta name="description" content="Portfolio von Mohamed Eleiwa aus der Region Stuttgart. Interaktive Webprojekte für E-Commerce, Hotellerie und Gastronomie.">
-<link rel="icon" href="mark.svg"><link rel="preload" href="horizon.webp" as="image"><link rel="stylesheet" href="type.css"><link rel="stylesheet" href="studio.css?v=10">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Eleiwa — Frontend, Webdesign & KI-Automation</title>
+<meta name="description" content="Mohamed Eleiwa entwickelt interaktive Websites und digitale Buchungs- und Shop-Erlebnisse. Frontend, Webdesign, WordPress und KI-Automation aus der Region Stuttgart — remote verfügbar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Eleiwa — Frontend, Webdesign & KI-Automation">
+<meta property="og:description" content="Interaktive Webprojekte, die man nicht nur ansehen, sondern ausprobieren kann.">
+<meta property="og:image" content="https://mohamedeleiwa.github.io/portfolio/horizon.webp">
+<meta property="og:url" content="https://mohamedeleiwa.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="horizon.webp" as="image">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="modern.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohamed Eleiwa","jobTitle":"Frontend Developer & Web Designer","email":"mailto:meleiwa01@gmail.com","url":"https://mohamedeleiwa.github.io/portfolio/","sameAs":["https://github.com/mohamedeleiwa"],"address":{"@type":"PostalAddress","addressLocality":"Leinfelden-Echterdingen","addressRegion":"Baden-Württemberg","addressCountry":"DE"},"knowsAbout":["HTML","CSS","JavaScript","GSAP","Three.js","WordPress","Responsive Web Design","KI-Automation"]}</script>
 </head>
 <body>
-<header><a class="brand" href="#start" aria-label="Mohamed Eleiwa – Startseite">ME<span>.</span></a>
-<nav aria-label="Hauptnavigation"><a href="#projekte">Projekte</a><a href="#profil">Über mich</a><a class="outline" href="#kontakt">Kontakt</a></nav></header>
-<main>
-<section id="start" class="hero">
-<div class="land" aria-hidden="true"><img src="horizon.webp" fetchpriority="high" alt=""><img src="volt.webp" alt=""><img src="riva.webp" alt=""><img src="sora.webp" alt=""></div>
-<div class="orbit" aria-hidden="true"></div>
-<div class="lead" aria-live="polite">
-<p class="tag">Frontend-Entwickler &amp; Webdesigner</p>
-<h1>Mohamed<br>Eleiwa<span>.</span></h1>
-<a class="cta" href="#projekte"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h6.6v6.6H0zM9.4 0H16v6.6H9.4zM0 9.4h6.6V16H0zm9.4 0H16V16H9.4z"/></svg><b>Projekte ansehen</b></a></div>
-<div class="base">
-<div class="clock"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.8" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg> Region Stuttgart <time></time></div>
-<div class="film" role="group" aria-label="Projektvorschau">
-<button aria-label="Startbild" aria-pressed="true"><img src="horizon.webp" alt=""></button>
-<button aria-label="VOLT ansehen" aria-pressed="false"><img src="volt.webp" alt=""></button>
-<button aria-label="Riva ansehen" aria-pressed="false"><img src="riva.webp" alt=""></button>
-<button aria-label="Sora ansehen" aria-pressed="false"><img src="sora.webp" alt=""></button>
-</div></div></section>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <a class="brand" href="#start" aria-label="Mohamed Eleiwa – Startseite">ME<span>.</span></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="#projekte">Projekte</a><a href="#automation">Automation Lab</a><a href="#profil">Profil</a>
+    <a class="nav-cta" href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" id="start">
+  <div class="hero-media" aria-hidden="true"><img src="horizon.webp" alt="" fetchpriority="high"><div class="hero-shade"></div><div class="orb orb-a"></div><div class="orb orb-b"></div></div>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="live-dot"></span> Remote verfügbar · Festanstellung & Freelance</p>
+    <h1>Websites,<br>die arbeiten<span>.</span></h1>
+    <p class="hero-lead" id="roleLead">Ich bin <strong>Mohamed Eleiwa</strong>, Frontend-Entwickler & Webdesigner bei Stuttgart. Ich baue interaktive Shop-, Buchungs- und Service-Erlebnisse — schnell, responsive und bis ins Detail durchdacht.</p>
+    <div class="role-switch" role="tablist" aria-label="Portfolio nach Rolle anpassen">
+      <button role="tab" aria-selected="true" data-role="frontend">Frontend</button>
+      <button role="tab" aria-selected="false" data-role="design">Webdesign</button>
+      <button role="tab" aria-selected="false" data-role="automation">KI-Automation</button>
+    </div>
+    <p class="role-note" id="roleNote">Für Frontend-Rollen: JavaScript-Logik, Zustandsverwaltung, Formulare, Performance und Animation stehen im Vordergrund.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#projekte">Live-Projekte testen</a>
+      <a class="btn ghost" href="mailto:meleiwa01@gmail.com?subject=Anfrage%20über%20Ihr%20Portfolio">E-Mail schreiben</a>
+    </div>
+  </div>
+  <aside class="scan-card" aria-label="60-Sekunden-Überblick für Recruiter">
+    <p class="scan-title">60-Sekunden-Scan</p>
+    <dl>
+      <div><dt>Profil</dt><dd>Frontend · Webdesign · WordPress</dd></div>
+      <div><dt>Beweis</dt><dd>3 interaktive Live-Demos</dd></div>
+      <div><dt>Stärke</dt><dd>Logik + Design + Motion</dd></div>
+      <div><dt>Standort</dt><dd>Region Stuttgart · Remote</dd></div>
+    </dl>
+    <a href="https://github.com/mohamedeleiwa" target="_blank" rel="noopener">GitHub ansehen ↗</a>
+  </aside>
+  <div class="hero-foot"><span>HTML · CSS · JavaScript · GSAP · Three.js · WordPress</span><span class="clock">Stuttgart <time id="clock"></time></span></div>
+</section>
+
+<section class="proof pad" aria-label="Arbeitsweise">
+  <p class="eyebrow dark">Nicht nur schön. Benutzbar.</p>
+  <h2>Design ist erst fertig,<br>wenn der Ablauf funktioniert<span>.</span></h2>
+  <div class="proof-grid">
+    <article><b>01</b><h3>Entscheidungen statt Dekoration</h3><p>Jedes Projekt löst ein konkretes Problem: den passenden Schuh finden, den Reisepreis verstehen oder einen Tisch ohne Reibung reservieren.</p></article>
+    <article><b>02</b><h3>Zustände, die man spürt</h3><p>Filter, Warenkörbe, Buchungsregeln und Auswahlzustände bleiben konsistent — auch auf dem Smartphone und bei Rücksprüngen.</p></article>
+    <article><b>03</b><h3>Motion mit Verantwortung</h3><p>Animation führt den Blick, statt ihn zu stehlen. Reduzierte Bewegung und Tastaturbedienung gehören zum Konzept.</p></article>
+  </div>
+</section>
+
 <section class="projects pad" id="projekte">
-<p class="tag">Portfolio</p><h2>Projekt<wbr>auswahl<span>.</span></h2>
-<article id="volt"><a class="cover v" href="volt.html" aria-label="VOLT – Shop öffnen"><img loading="lazy" src="volt.webp" alt="Silberner Laufschuh vor leuchtend rotem Hintergrund"><strong>RUN<br>LOUD.</strong></a>
-<div class="meta"><div><h3>VOLT Running</h3><p>E-Commerce · Produktfilter, Größenwahl und Warenkorb</p></div><a class="outline" href="volt.html">Shop ansehen</a></div><details class="insight"><summary>Konzept & Umsetzung</summary><p>Wer auf einem Waldweg läuft, sucht einen anderen Schuh als jemand, der für den nächsten Stadtlauf trainiert. Der Schuhfinder führt direkt zur passenden Auswahl. Im Warenkorb bleiben dasselbe Modell in zwei Größen und die jeweiligen Mengen getrennt.</p><p>JavaScript · Filter und Sortierung · Local Storage</p></details></article>
-<article id="riva"><a class="cover r" href="riva.html" aria-label="Riva – Hotel öffnen"><img loading="lazy" src="riva.webp" alt="Beleuchtetes Berghotel am Pool bei Sonnenuntergang"><strong>Riva<small>Alpine Retreat</small></strong></a>
-<div class="meta"><div><h3>Riva Alpine Retreat</h3><p>Hotellerie · Zimmervergleich, Reiseplanung und Preisberechnung</p></div><a class="outline" href="riva.html">Hotel entdecken</a></div><details class="insight"><summary>Konzept & Umsetzung</summary><p>Ein längerer Aufenthalt, ein weiterer Gast oder ein Abendmenü verändern den Reisepreis. Die Buchungsansicht zeigt jede Position einzeln und lässt nur Zimmer auswählen, die genug Platz für die Reisegruppe bieten.</p><p>Datumslogik · Formularvalidierung · Dynamische Preisberechnung</p></details></article>
-<article id="sora"><a class="cover s" href="sora.html" aria-label="Sora – Restaurant öffnen"><img loading="lazy" src="sora.webp" alt="Lachs-Nigiri im warmen Licht der Sushi-Bar"><strong>SORA<small>Japanese Dining</small></strong></a>
-<div class="meta"><div><h3>Sora Stuttgart</h3><p>Gastronomie · Digitale Speisekarte, Menüauswahl und Tischreservierung</p></div><a class="outline" href="sora.html">Restaurant ansehen</a></div><details class="insight"><summary>Konzept & Umsetzung</summary><p>Gäste können zwischen der Speisekarte und einzelnen Gerichten wechseln, ohne ihre Auswahl zu verlieren. Die Reservierung berücksichtigt Ruhetage und bietet Plätze am Tresen nur für ein oder zwei Personen an.</p><p>Interaktive Speisekarte · Zustandsverwaltung · Terminlogik</p></details></article>
-<p class="note">Drei eigenständige Konzeptprojekte mit fiktiven Marken und Beispieldaten. Alle Abläufe lassen sich direkt im Browser ausprobieren.</p></section>
-<section id="profil" class="pad"><div><p class="tag">Über mich</p><h2>Mohamed<br>Eleiwa<span>.</span></h2></div><div><p>Ich bin Frontend-Entwickler aus Leinfelden-Echterdingen bei Stuttgart. Ich entwerfe und entwickle Websites, die auf dem Smartphone genauso gut funktionieren wie am großen Bildschirm.</p>
-<dl><dt>Schwerpunkte</dt><dd>Webdesign, responsive Benutzeroberflächen, Animation</dd><dt>Technologien</dt><dd>HTML, CSS, JavaScript, GSAP, Three.js und WordPress</dd><dt>Berufserfahrung</dt><dd>Freiberufliche Webentwicklung und Zusammenarbeit mit Design- und Backend-Teams bei Nawa.</dd><dt>Studium</dt><dd>Bachelor in Multimedia-Technologie und Webentwicklung</dd></dl></div></section></main>
-<footer class="pad" id="kontakt"><p class="tag">Kontakt</p><a class="email" href="mailto:meleiwa01@gmail.com">meleiwa01@gmail.com</a><div><a href="https://github.com/mohamedeleiwa">GitHub</a><a href="#start">Nach oben</a></div></footer>
-<script src="gsap.min.js"></script><script src="ScrollTrigger.min.js"></script><script src="cinema.js?v=10"></script></body></html>
+  <div class="section-head"><div><p class="eyebrow dark">Ausgewählte Arbeiten</p><h2>Projekte zum<br>Ausprobieren<span>.</span></h2></div><p>Eigenständige Konzeptprojekte mit fiktiven Marken und Beispieldaten. Alle Abläufe lassen sich direkt im Browser testen.</p></div>
+
+  <article class="case case-red" data-tags="frontend design">
+    <a class="case-media" href="volt.html" aria-label="VOLT Running Live-Demo öffnen"><img src="volt.webp" alt="Silberner Laufschuh vor leuchtend rotem Hintergrund" loading="lazy"><span class="case-open">Live-Demo öffnen ↗</span></a>
+    <div class="case-body"><p class="case-kicker">E-Commerce · Produktfindung</p><h3>VOLT Running</h3><p class="case-lead">Ein Schuhfinder, der aus Untergrund, Ziel und Tempo eine verständliche Auswahl macht — statt Besucher mit Filtern allein zu lassen.</p>
+      <ul class="chips"><li>JavaScript</li><li>Filter & Sortierung</li><li>Local Storage</li><li>Warenkorb-Logik</li></ul>
+      <details><summary>Decision Log</summary><div class="decision"><p><strong>Problem:</strong> Zu viele Modelle, zu wenig Orientierung.</p><p><strong>Entscheidung:</strong> Geführte Auswahl vor klassischer Filterwand.</p><p><strong>Detail:</strong> Dasselbe Modell bleibt in zwei Größen mit getrennten Mengen im Warenkorb.</p></div></details>
+    </div>
+  </article>
+
+  <article class="case case-alpine" data-tags="frontend design automation">
+    <a class="case-media" href="riva.html" aria-label="Riva Alpine Retreat Live-Demo öffnen"><img src="riva.webp" alt="Beleuchtetes Berghotel am Pool bei Sonnenuntergang" loading="lazy"><span class="case-open">Live-Demo öffnen ↗</span></a>
+    <div class="case-body"><p class="case-kicker">Hotellerie · Buchung & Preislogik</p><h3>Riva Alpine Retreat</h3><p class="case-lead">Eine Buchungsansicht, die jeden Preisbestandteil erklärt und nur Zimmer anbietet, die wirklich zur Reisegruppe passen.</p>
+      <ul class="chips"><li>Datumslogik</li><li>Validierung</li><li>Dynamische Preise</li><li>Responsive UX</li></ul>
+      <details><summary>Decision Log</summary><div class="decision"><p><strong>Problem:</strong> Buchungspreise wirken oft wie eine Blackbox.</p><p><strong>Entscheidung:</strong> Jede Position einzeln und sofort sichtbar berechnen.</p><p><strong>Detail:</strong> Kapazität wird geprüft, bevor ein Zimmer wählbar ist.</p></div></details>
+    </div>
+  </article>
+
+  <article class="case case-sora" data-tags="frontend design automation">
+    <a class="case-media" href="sora.html" aria-label="SORA Japanese Dining Live-Demo öffnen"><img src="sora.webp" alt="Lachs-Nigiri im warmen Licht der Sushi-Bar" loading="lazy"><span class="case-open">Live-Demo öffnen ↗</span></a>
+    <div class="case-body"><p class="case-kicker">Gastronomie · Menü & Reservierung</p><h3>SORA Japanese Dining</h3><p class="case-lead">Digitale Speisekarte und Tischreservierung in einem ruhigen Ablauf — ohne Auswahlverlust und mit echten Hausregeln.</p>
+      <ul class="chips"><li>Interaktives Menü</li><li>State Management</li><li>Terminlogik</li><li>Formular-UX</li></ul>
+      <details><summary>Decision Log</summary><div class="decision"><p><strong>Problem:</strong> Menü und Reservierung sind meist getrennte Welten.</p><p><strong>Entscheidung:</strong> Auswahl bleibt erhalten, während Gäste stöbern.</p><p><strong>Detail:</strong> Ruhetage und Tresenplätze nur für ein bis zwei Personen werden berücksichtigt.</p></div></details>
+    </div>
+  </article>
+</section>
+
+<section class="automation pad" id="automation">
+  <div class="section-head light"><div><p class="eyebrow">Automation Lab · Konzept-Simulation</p><h2>Vom Klick<br>zum Ablauf<span>.</span></h2></div><p>So denke ich Buchungsprozesse weiter: Website, Bestätigung, Erinnerung und CRM als ein verlässlicher Ablauf. Diese Simulation sendet keine Daten.</p></div>
+  <div class="flow" aria-label="Interaktive Automation-Simulation">
+    <div class="flow-steps" id="flowSteps">
+      <button class="flow-step active" data-step="0"><b>1</b><span>Reservierung</span><small>Gast wählt Termin</small></button>
+      <button class="flow-step" data-step="1"><b>2</b><span>Prüfung</span><small>Regeln & Kapazität</small></button>
+      <button class="flow-step" data-step="2"><b>3</b><span>Bestätigung</span><small>E-Mail & Kalender</small></button>
+      <button class="flow-step" data-step="3"><b>4</b><span>Erinnerung</span><small>Vor dem Besuch</small></button>
+      <button class="flow-step" data-step="4"><b>5</b><span>CRM</span><small>Kontakt & Feedback</small></button>
+    </div>
+    <div class="flow-panel"><p class="flow-status" id="flowStatus">Bereit</p><h3 id="flowTitle">Reservierung erfassen</h3><p id="flowText">Der Gast wählt Datum, Uhrzeit und Personenzahl. Die Oberfläche verhindert ungültige Kombinationen, bevor sie entstehen.</p><button class="btn primary" id="flowRun">Ablauf simulieren</button></div>
+  </div>
+  <p class="honest">Ehrlich gekennzeichnet: Das ist eine Frontend-Simulation meiner Prozesslogik. Der nächste Ausbauschritt ist die echte Anbindung über Webhooks, n8n/Make und APIs.</p>
+</section>
+
+<section class="skills pad" id="profil">
+  <p class="eyebrow dark">Profil & Belege</p><h2>Was ich kann.<br>Und woran man es sieht<span>.</span></h2>
+  <div class="skill-grid">
+    <article><h3>Im Portfolio belegt</h3><ul><li>HTML, CSS & JavaScript</li><li>Responsive Benutzeroberflächen</li><li>Formulare, Buchungs- und Preislogik</li><li>GSAP-Animation & interaktive Zustände</li><li>Three.js-Grundlagen im Webkontext</li></ul></article>
+    <article><h3>Beruflicher Hintergrund</h3><ul><li>Freiberufliche Webentwicklung</li><li>Zusammenarbeit mit Design- und Backend-Teams bei Nawa</li><li>Bachelor in Multimedia-Technologie & Webentwicklung</li><li>WordPress als Teil meines Web-Stacks</li></ul></article>
+    <article class="developing"><h3>Aktuell im Ausbau</h3><ul><li>KI-Automation mit APIs, Webhooks & n8n</li><li>React / TypeScript</li><li>Figma Design Systems</li><li>WordPress-Editor- und Wartungs-Workflows</li></ul><p>Diese Punkte stelle ich nicht als Senior-Erfahrung dar — sie sind meine nächsten belegbaren Projekte.</p></article>
+  </div>
+  <div class="quality">
+    <h3>Quality Lab</h3>
+    <p>Vor dem Versand an Kunden oder Arbeitgeber prüfe ich:</p>
+    <ul><li>Mobile & Desktop</li><li>Tastatur & Fokus</li><li>Kontrast & Lesbarkeit</li><li>Reduced Motion</li><li>Ladezeit & Bildgrößen</li><li>Meta & Link-Vorschau</li></ul>
+  </div>
+</section>
+
+<section class="contact pad" id="kontakt">
+  <p class="eyebrow">Kontakt</p>
+  <h2>Ein Team,<br>das liefert<span>?</span></h2>
+  <p>Ich suche eine Remote-Festanstellung oder passende Freelance-/Teilzeitprojekte im Webdesign, Frontend und perspektivisch KI-Automation.</p>
+  <a class="contact-mail" href="mailto:meleiwa01@gmail.com">meleiwa01@gmail.com</a>
+  <div class="contact-links"><a href="https://github.com/mohamedeleiwa" target="_blank" rel="noopener">GitHub ↗</a><a href="mailto:meleiwa01@gmail.com?subject=Lebenslauf%20anfordern">Lebenslauf anfordern</a><a href="#start">Nach oben ↑</a></div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Mohamed Eleiwa</span><span>Leinfelden-Echterdingen · Region Stuttgart · Remote</span></footer>
+<script src="modern.js" defer></script>
+</body>
+</html>
